@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Greenfields</title>
+    <!-- Logo -->
+    <link rel="shortcut icon" href="assets/Logo.png" type="image/x-icon" />
+    <!-- Remix Icon -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="bootstrap/bootstrap.css" />
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <!-- My CSS -->
+    <link rel="stylesheet" href="my style/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark custom-navbar me-auto">
+      <div class="container">
+        <!-- Logo -->
+        <a class="navbar-brand" href="#"
+          ><img src="assets/Greenfields.png" alt=""
+        /></a>
+        <!-- Hamburger Icon -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <!-- Navigation -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <!-- First ul -->
+          <ul class="custom-navbar-nav navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Recipe</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Contact Us</a>
+            </li>
+          </ul>
+          <!-- Second ul -->
+          <ul class="navbar-nav ms-5 custom-navbar-icon">
+            <li class="nav-item">
+              <a class="nav-link" href="#"
+                ><img src="assets/User.png" alt="user icon"
+              /></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"
+                ><img src="assets/Cart.png" alt="cart icon"
+              /></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="row">
+          <div class="col">
+            <div class="main">
+              <img src="assets/Logo.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div id="carouselExample" class="carousel slide">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="assets/Hero 7.png" class="d-block w-100" alt="..." />
+        </div>
+        <div class="carousel-item">
+          <img src="assets/Hero 2.png" class="d-block w-100" alt="..." />
+        </div>
+        <div class="carousel-item">
+          <img src="assets/Hero 3.png" class="d-block w-100" alt="..." />
+        </div>
+        <div class="carousel-item">
+          <img src="assets/Hero 4.png" class="d-block w-100" alt="..." />
+        </div>
+        <div class="carousel-item">
+          <img src="assets/Hero 5.png" class="d-block w-100" alt="..." />
+        </div>
+        <div class="carousel-item">
+          <img src="assets/Hero 6.png" class="d-block w-100" alt="..." />
+        </div>
+        <div class="carousel-item">
+          <img src="assets/Hero 1.png" class="d-block w-100" alt="..." />
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExample"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"> </span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExample"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"> </span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <!-- About Us -->
+    <section class="about-us">
+      <div class="container mt-5">
+        <div class="row">
+          <h2 class="title mb-5">TENTANG KAMI?</h2>
+          <div class="col-lg-7 mb-md-5">
+            <div class="imgs-grid mt-5">
+              <div class="grid grid-1">
+                <img src="assets/Product.png" alt="" />
+              </div>
+              <div class="grid grid-2">
+                <img src="assets/Yoghurt Bottle.png" alt="" />
+              </div>
+              <div class="grid grid-3">
+                <img src="assets/All Products.png" alt="" />
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="custom-card mb-5">
+              <div class="front">
+                <h3>Komitmen Kami</h3>
+              </div>
+              <div class="back">
+                <p>
+                  PT Greenfields Indonesia mengoperasikan peternakan sapi perah
+                  dan pabrik pengolahan terintegrasi terbesar di Asia Tenggara.
+                  Sapi-sapi pilihan kami pelihara dengan sepenuh hati, karena
+                  kami yakin Sapi yang bahagia akan menghasilkan susu
+                  berkualitas tinggi pula.
+                </p>
+              </div>
+            </div>
+            <div class="custom-card mb-5">
+              <div class="front">
+                <h3>Visi Misi</h3>
+              </div>
+              <div class="back">
+                <p>
+                  Greenfields berkomitmen untuk senantiasa menghasilkan produk
+                  susu dan olahan susu dengan kualitas terbaik dan standar
+                  layanan tertinggi untuk anda. Seluruh produk kami berasal 100%
+                  susu segar alami yang diproduksi secara konsisten.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="timeline d-block d-lg-flex d-md-flex">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3 mb-5 mt-5 info">
+            <h2>Company History</h2>
+          </div>
+
+          <div class="col-lg-9">
+            <ol>
+              <li>
+                <div>
+                  <time>1997</time> Pada 14 Maret, PT Greenfields Indonesia
+                  berdiri dengan membangun peternakan di Desa Babadan, Jawa
+                  Timur dan mendatangkan sapi kualitas terbaik dari Australia.
+                </div>
+              </li>
+              <li>
+                <div>
+                  <time>2000</time> Greenfields secara resmi hadir sebagai merek
+                  susu di Indonesia. Susu yang kami hasilkan merupakan susu
+                  dengan berkualitas tinggi serta memenuhi syarat terketat dalam
+                  dunia mikrobiologi.
+                </div>
+              </li>
+              <li>
+                <div>
+                  <time>2003</time> Sukses berkembang pesat di Indonesia, kami
+                  ekspansi ke Singapura.
+                </div>
+              </li>
+              <li>
+                <div>
+                  <time>2007</time> Setelah sukses di Singapura, kami melakukan
+                  perluasan distribusi ke Hongkong.
+                </div>
+              </li>
+              <li>
+                <div>
+                  <time>2014</time> Ekspansi peternakan Greenfields yang pertama
+                  di kaki Gunung Kawi, Malang menjadi berkapasitas dobel
+                  populasi ternaknya. Peningkatan produktifitas individu ternak
+                  dengan teknologi tunnel ventilation barn.
+                </div>
+              </li>
+              <li>
+                <div>
+                  <time>2017</time> Perpindahan pabrik ke Palaan yang didesain
+                  untuk dapat menyerap 320 ton susu segar per hari dan masih
+                  dapat dikembangkan sampai dengan 450 ton susu segar perhari
+                  dengan penambahan peralatan dan lini produksi produk baru.
+                </div>
+              </li>
+              <li>
+                <div>
+                  <time>2018</time> Peresmian peternakan ke-2 Greenfields di
+                  Wlingi, Blitar di atas lahan seluas 172 hektare, berkapasitas
+                  4.000 ekor sapi laktasi.
+                </div>
+              </li>
+              <li>
+                <div>
+                  <time>2021</time> Pabrik Greenfields di Palaan, menjadi pabrik
+                  dengan kapasitas solar panel yang terbesar di Jawa Timur.
+                  Dengan sumber utilitas yang efisien dan ramah lingkungan.
+                </div>
+              </li>
+              <li>
+                <div>
+                  <time>2022</time> Di tengah wabah Penyakit Mulut dan Kuku pada
+                  2022 yang mengancam ketahanan pangan susu nasional, integrated
+                  dairy farm, Greenfields bisa melalui ini dengan baik tanpa ada
+                  seekorpun yang terjangkit penyakit PMK.
+                </div>
+              </li>
+              <li></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product -->
+    <section class="product">
+      <div class="container">
+        <div class="stack-area d-lg-flex d-md-flex d-block stack-area">
+          <div class="left">
+            <div class="title">Our Products</div>
+            <div class="sub-title">
+              Produk Greenfields terbuat dari 100% susu segar alami yang sehat,
+              murni, dan bernutrisi, disajikan dalam berbagai bentuk seperti
+              susu UHT, yogurt, dan keju, yang lezat, praktis, serta cocok untuk
+              dinikmati kapan saja dan menjadi pelengkap hidangan.
+            </div>
+          </div>
+          <div class="right">
+            <div class="card custom-card">
+              <div class="sub me-auto">Milk</div>
+              <img src="assets/Fresh Milk.png" alt="" />
+            </div>
+            <div class="card custom-card">
+              <div class="sub me-auto">Yoghurt</div>
+              <img src="assets/Yoghurt.png" alt="" />
+            </div>
+            <div class="card custom-card">
+              <div class="sub me-auto">Cheese</div>
+              <img src="assets/Cheese.png" alt="" />
+            </div>
+            <div class="card custom-card">
+              <div class="sub me-auto">Whip Cream</div>
+              <img src="assets/Whip Cream.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- All Products -->
+    <section class="all-products">
+      <div class="container">
+        <!-- Milk -->
+        <div class="row">
+          <h2 class="title mb-5">Milk</h2>
+          <div class="col-lg-3 mb-5">
+            <div class="product-img" data-aos="flip-up">
+              <img
+                class="mb-3"
+                width="200px"
+                src="assets/Full Cream.png"
+                alt=""
+              />
+            </div>
+            <div class="product-img" data-aos="flip-up">
+              <img class="mb-3" width="200px" src="assets/Skimmed.png" alt="" />
+            </div>
+          </div>
+          <div class="col-lg-3 mb-5">
+            <div class="product-img" data-aos="flip-up">
+              <img class="mb-3" width="200px" src="assets/Low Fat.png" alt="" />
+            </div>
+            <div class="product-img" data-aos="flip-up">
+              <img class="mb-3" width="200px" src="assets/Coffee.png" alt="" />
+            </div>
+          </div>
+          <div class="col-lg-3 mb-5">
+            <div class="product-img" data-aos="flip-up">
+              <img
+                class="mb-3"
+                width="200px"
+                src="assets/Chocolate.png"
+                alt=""
+              />
+            </div>
+            <div class="product-img" data-aos="flip-up">
+              <img class="mb-3" width="200px" src="assets/Belgian.png" alt="" />
+            </div>
+          </div>
+          <div class="col-lg-3 mb-5">
+            <div class="product-img" data-aos="flip-up">
+              <img
+                class="mb-3"
+                width="200px"
+                src="assets/Strawberry.png"
+                alt=""
+              />
+            </div>
+          </div>
+        </div>
+        <!-- Yoghurt -->
+        <div class="row">
+          <h2 class="title mb-5">Yoghurt</h2>
+          <div class="col-lg-3 mb-5">
+            <div class="product-img" data-aos="flip-up">
+              <img
+                class="mb-3"
+                width="200px"
+                src="assets/Yoghurt Ori.png"
+                alt=""
+              />
+            </div>
+            <div class="product-img" data-aos="flip-up">
+              <img
+                class="mb-3"
+                width="200px"
+                src="assets/Yoghurt Lychee.png"
+                alt=""
+              />
+            </div>
+            <div class="product-img" data-aos="flip-up">
+              <img
+                class="mb-3"
+                width="200px"
+                src="assets/Pouch Mango.png"
+                alt=""
+              />
+            </div>
+            <div class="product-img" data-aos="flip-up">
+              <img
+                class="mb-3"
+                width="200px"
+                src="assets/Cup Blueberry.png"
+                alt=""
+              />
+            </div>
+          </div>
+          <div class="col-lg-3 mb-5">
+            <div class="product-img" data-aos="flip-up">
+              <img
+                class="mb-3"
+                width="200px"
+                src="assets/Yoghurt Strawberry.png"
+                alt=""
+              />
+            </div>
+            <div class="product-img" data-aos="flip-up">
+              <img
+                class="mb-3"
+                width="200px"
+                src="assets/Pouch Ori.png"
+                alt=""
+              />
+            </div>
+            <div class="product-img" data-aos="flip-up">
+              <img
+                class="mb-3"
+                width="200px"
+                src="assets/Cup Plain.png"
+                alt=""
+              />
+            </div>
+            <div class="product-img" data-aos="flip-up">
+              <img
+                class="mb-3"
+                width="200px"
+                src="assets/Cup Mango.png"
+                alt=""
+              />
+            </div>
+          </div>
+          <div class="col-lg-3 mb-5">
+            <div class="product-img" data-aos="flip-up">
+              <img
+                class="mb-3"
+                width="200px"
+                src="assets/Yoghurt Blueberry.png"
+                alt=""
+              />
+            </div>
+            <div class="product-img" data-aos="flip-up">
+              <img
+                class="mb-3"
+                width="200px"
+                src="assets/Pouch Strawberry.png"
+                alt=""
+              />
+            </div>
+            <div class="product-img" data-aos="flip-up">
+              <img class="mb-3" width="200px" src="assets/Cup Ori.png" alt="" />
+            </div>
+          </div>
+          <div class="col-lg-3 mb-5">
+            <div class="product-img" data-aos="flip-up">
+              <img
+                class="mb-3"
+                width="200px"
+                src="assets/Yoghurt Mango.png"
+                alt=""
+              />
+            </div>
+            <div class="product-img" data-aos="flip-up">
+              <img
+                class="mb-3"
+                width="200px"
+                src="assets/Pouch Blueberry.png"
+                alt=""
+              />
+            </div>
+            <div class="product-img" data-aos="flip-up">
+              <img
+                class="mb-3"
+                width="200px"
+                src="assets/Cup Strawberry.png"
+                alt=""
+              />
+            </div>
+          </div>
+        </div>
+        <!-- Cheese -->
+        <div class="row">
+          <h2 class="title mb-5">Cheese</h2>
+          <div class="col-lg-3 mb-5">
+            <div class="product-img" data-aos="flip-up">
+              <img
+                class="mb-3"
+                width="200px"
+                src="assets/Bocconcini Cheese.png"
+                alt=""
+              />
+            </div>
+          </div>
+          <div class="col-lg-3 mb-5">
+            <div class="product-img" data-aos="flip-up">
+              <img
+                class="mb-3"
+                width="200px"
+                src="assets/Ricotta Cheese.png"
+                alt=""
+              />
+            </div>
+          </div>
+          <div class="col-lg-3 mb-5">
+            <div class="product-img" data-aos="flip-up">
+              <img
+                class="mb-3"
+                width="200px"
+                src="assets/Mozarella Shredded Cheese.png"
+                alt=""
+              />
+            </div>
+          </div>
+          <div class="col-lg-3 mb-5">
+            <div class="product-img" data-aos="flip-up">
+              <img
+                class="mb-3"
+                width="200px"
+                src="assets/Mozarella Cheese.png"
+                alt=""
+              />
+            </div>
+          </div>
+        </div>
+        <!-- Whip Cream -->
+        <div class="row">
+          <h2 class="title mb-5">Whip Cream</h2>
+          <div class="col-lg-12 mb-5">
+            <div class="product-img" data-aos="flip-up">
+              <img
+                class="mb-3"
+                width="200px"
+                src="assets/Whipping Cream.png"
+                alt=""
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Buy it Now! -->
+    <div class="container">
+      <div class="row">
+        <div class="col">
+          <div class="slider">
+            <div class="title">
+              <h3>BELI SEKARANG DI TOKO KESAYANGANMU---</h3>
+            </div>
+            <div class="logos">
+              <img src="assets/Tokopedia.png" alt="" />
+              <img src="assets/Astro.png" alt="" />
+              <img src="assets/Indomaret.png" alt="" />
+              <img src="assets/Sayurbox.png" alt="" />
+              <img src="assets/Segar.png" alt="" />
+              <img src="assets/Alfagift.png" alt="" />
+
+              <img src="assets/Tokopedia.png" alt="" />
+              <img src="assets/Astro.png" alt="" />
+              <img src="assets/Indomaret.png" alt="" />
+              <img src="assets/Sayurbox.png" alt="" />
+              <img src="assets/Segar.png" alt="" />
+              <img src="assets/Alfagift.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kitchen -->
+    <section class="kitchen">
+      <div class="container">
+        <div class="row d-flex justify-content-between">
+          <h2 class="title mt-5">Fun Cook!</h2>
+          <p class="mb-5">
+            Berbagai macam resep lezat yang terbuat dari greenfields. Cobain
+            Yuk!!!
+          </p>
+          <div class="col-lg-4 col-md-5">
+            <div class="post-entry">
+              <a href="#" class="post-thumbnail"
+                ><img
+                  width="300px"
+                  src="assets/Inside-Out-Toast.png"
+                  alt="" /></a
+              ><a href="#" class="btn custom-btn mb-5">See Recipe--></a>
+              <a href="#" class="post-thumbnail"
+                ><img width="300px" src="assets/Panchoco.png" alt="" /></a
+              ><a href="#" class="btn custom-btn mb-5">See Recipe--></a>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-5">
+            <div class="post-entry">
+              <a href="#" class="post-thumbnail"
+                ><img
+                  width="300px"
+                  src="assets/Roasted Milk Tea.png"
+                  alt="" /></a
+              ><a href="#" class="btn custom-btn mb-5">See Recipe--></a>
+              <a href="#" class="post-thumbnail"
+                ><img
+                  width="300px"
+                  src="assets/No Bake Creamy Cake.png"
+                  alt="" /></a
+              ><a href="#" class="btn custom-btn mb-5">See Recipe--></a>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-5">
+            <div class="post-entry">
+              <a href="#" class="post-thumbnail"
+                ><img width="300px" src="assets/Creamy Mozamen.png" alt="" /></a
+              ><a href="#" class="btn custom-btn mb-5">See Recipe--></a>
+              <a href="#" class="post-thumbnail"
+                ><img
+                  width="300px"
+                  src="assets/Puding Susu Kotak.png"
+                  alt="" /></a
+              ><a href="#" class="btn custom-btn mb-5">See Recipe--></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="testimonial">
+      <div class="container">
+        <div class="row d-sm-block">
+          <h2 class="title text-center mt-5 mb-5 mx-auto">Testimonial</h2>
+          <div class="col">
+            <div class="section-grid mb-5">
+              <div class="section-card">
+                <span><i class="ri-double-quotes-l"></i></span>
+                <h4>Fresh dan Nagih</h4>
+                <p>
+                  Aku udah coba banyak merek susu, tapi Greenfields tuh rasanya
+                  beda. Segar banget deh dan nggak bikin enek. Anakku juga
+                  maunya minum greenfields tiap pagi. Pokoknya bikin nagih deh.
+                </p>
+                <img width="70px" src="assets/profile.jpg" alt="user" />
+                <h5>Rina Putri</h5>
+                <h6>Ibu Rumah Tangga</h6>
+              </div>
+              <div class="section-card">
+                <span><i class="ri-double-quotes-l"></i></span>
+                <h4>Cara Gaya Hidup Sehat yang Nyaman</h4>
+                <p>
+                  Yoghurt Greenfields dah jadi camilan favoritku tiap hari.
+                  Selain enak, teksturnya creamy lembut gitu dan bikin perut
+                  lebih nyaman. Pas banget buat gaya hidup sehat.
+                </p>
+                <img width="70px" src="assets/profile.jpg" alt="user" />
+                <h5>Nadya Kusuma,</h5>
+                <h6>Mahasiswa</h6>
+              </div>
+              <div class="section-card">
+                <span><i class="ri-double-quotes-l"></i></span>
+                <h4>Kualitas Terbaik</h4>
+                <p>
+                  Di restoranku biasanya pakenya keju Greenfields untuk berbagai
+                  menu. Alasannya karena keju greenfields itu teksturnya lembut,
+                  mudah meleleh, dan rasanya cocok buat pizza maupun pasta ala
+                  restoran bintang lima.
+                </p>
+                <img width="70px" src="assets/profile.jpg" alt="user" />
+                <h5>Budi Santoso</h5>
+                <h6>Chef Restoran</h6>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact">
+      <div class="container">
+        <div class="row">
+          <h2 class="title mt-5">Ingin Sampaikan Pesan pada Greenfields?</h2>
+          <p class="text-center mb-5">
+            Tinggalkan pesan kepada tim Greenfields Consumer Feedback dengan
+            mengisi form di bawah
+          </p>
+          <div class="col-lg-12 mb-5">
+            <form action="#">
+              <div class="form-group">
+                <label for="kategori">Kategori</label>
+                <select id="kategori">
+                  <option>Sales</option>
+                  <option>Sponsorship</option>
+                  <option>Product Feedback</option>
+                  <option>Job Vacancy</option>
+                  <option>Product Knowledge</option>
+                  <option>About Greenfields</option>
+                  <option>Others</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="nama">Nama</label>
+                <input type="text" id="nama" placeholder="Masukan Nama" />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Masukan Email" />
+              </div>
+              <div class="form-group">
+                <label for="negara">Negara</label>
+                <select id="negara">
+                  <option>Indonesia</option>
+                  <option>Singapore</option>
+                  <option>Others</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="kontak">Nomor Kontak</label>
+                <input
+                  type="text"
+                  id="kontak"
+                  placeholder="Masukan nomor kontak"
+                />
+              </div>
+              <div class="form-group">
+                <label for="pesan">Pesan</label>
+                <textarea id="pesan" placeholder="Tulis Pesan"></textarea>
+              </div>
+              <button class="form-submit" type="submit">Kirim</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-wrap">
+        <div class="footer-content">
+          <h3>Contact Us</h3>
+          <p>Email:consumerfeedback@greenfieldsdairy.com</p>
+          <p>Phone:+62 851 7210 0967</p>
+          <p>
+            Address:South Tower 3rd Floor, Grand Boulevard BSD Green Office
+            Park, BSD City, Tangerang 15345 Banten, Indonesia
+          </p>
+        </div>
+        <div class="footer-content">
+          <h3>Quick Links</h3>
+          <ul class="list">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Recipe</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-content">
+          <h3>Follow Us</h3>
+          <ul class="social-icons">
+            <li>
+              <a href=""><i class="fab fa-facebook"></i></a>
+            </li>
+            <li>
+              <a href=""><i class="fab fa-twitter"></i></a>
+            </li>
+            <li>
+              <a href=""><i class="fab fa-instagram"></i></a>
+            </li>
+            <li>
+              <a href=""><i class="fab fa-linkedin"></i></a>
+            </li>
+            <li>
+              <i class="fa-brands fa-youtube"></i>
+            </li>
+            <li><i class="fa-brands fa-tiktok"></i></li>
+          </ul>
+        </div>
+      </div>
+      <div class="bottom-bar">
+        <p>Copyright © 2021 Greenfields. All rights reserved | Saran</p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="bootstrap/bootstrap.bundle.js"></script>
+
+    <!-- Type js -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <script src="main.js"></script>
+  </body>
+</html>
